@@ -1,0 +1,10 @@
+Pixel Dungeon
+Copyright (C) 2012-2015 Oleg Dolya
+
+This tree is a C# / MonoGame reimplementation. Terrain flags, the actor
+timestamp scheduler, shadow-cast field of view, and ballistics follow the
+original Pixel Dungeon, which is licensed under the GNU GPL v3.
+See LICENSE.txt.
+
+The presentation layer (Camera, Image, Tilemap, SpriteBatch) is written
+against MonoGame and does not reuse the Noosa / GLES renderer.

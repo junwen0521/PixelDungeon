@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/PixelDungeon.Core/PixelDungeon.Core.csproj" />
+  <Project Path="src/PixelDungeon.Render/PixelDungeon.Render.csproj" />
+  <Project Path="src/PixelDungeon.Game/PixelDungeon.Game.csproj" />
+</Solution>
